@@ -1,7 +1,13 @@
 # QC-03 · Quantum network optimization
 
+[Quantum lab](https://github.com/alvarovillalbaa/quantum) · [Study results](https://github.com/alvarovillalbaa/quantum/blob/main/docs/synthesis/findings.md)
+
+The coordinator combines [pass yields](https://github.com/alvarovillalbaa/satellite-quantum-links) with [signature costs](https://github.com/alvarovillalbaa/post-quantum-authentication). [Resource estimation](https://github.com/alvarovillalbaa/quantum-resource-estimation) and [autonomous science](https://github.com/alvarovillalbaa/autonomous-science) use the resulting service scores.
+
+Run `python3.12 -B -m unittest discover -s tests/unit` from this repository for its unit tests.
+
 Can one terminal serve more demand by accounting for authentication time?
-The [protocol](../docs/hypotheses/optics-v1.md) fixes the service model.
+The [protocol](https://github.com/alvarovillalbaa/quantum/blob/main/docs/hypotheses/optics-v1.md) fixes the service model.
 A schedule chooses one of three stations per opportunity. A release delivers
 the published bits for that entire pass when the sky is clear and the two
 signatures fit within the remaining time. Demand caps apply separately.
@@ -14,7 +20,7 @@ choice and updates demand from observed deliveries. The delay-blind arm can
 select a late contact but receives zero for the missed delivery. Both planners
 must pay the same authentication costs.
 
-The [frozen settings](../evaluation/docs/results/optics-v1/freeze.json)
+The [frozen settings](https://github.com/alvarovillalbaa/quantum/blob/main/evaluation/docs/results/optics-v1/freeze.json)
 selected three steps and squared probabilities. Compare the
 [confirmation](docs/results/optics-v1/confirm.json) and
 [replication](docs/results/optics-v1/replicate.json) with the one-step
